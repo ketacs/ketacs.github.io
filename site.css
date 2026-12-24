@@ -87,8 +87,13 @@ dd { margin: 0; }
 .start a:not(.button) { color: #fff; }
 .start .actions { margin: 28px 0 0; }
 
+.legal h1 { margin-bottom: 24px; }
+.legal h2 { margin: 48px 0 12px; font-size: 24px; }
+.legal ul, .legal ol { max-width: 68ch; padding-left: 24px; }
+.legal li { margin-bottom: 8px; }
+
 footer { padding-block: 36px; background: var(--deep); color: #d9c8ea; font-size: 15px; }
-footer a { margin-right: 20px; color: #fff; }
+footer a { display: inline-block; margin-right: 20px; color: #fff; }
 footer p { max-width: 90ch; }
 
 @media (max-width: 800px) {
