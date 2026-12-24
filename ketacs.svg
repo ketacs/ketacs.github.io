@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#301363"/>
+      <stop offset="0.52" stop-color="#200746"/>
+      <stop offset="1" stop-color="#230452"/>
+    </linearGradient>
+    <linearGradient id="chevron" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D8A7FC"/>
+      <stop offset="0.5" stop-color="#B46AFC"/>
+      <stop offset="1" stop-color="#8A2DF4"/>
+    </linearGradient>
+    <linearGradient id="minibuffer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F1DEFE"/>
+      <stop offset="1" stop-color="#E4C6FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="32" height="32" rx="7.2" fill="url(#background)"/>
+  <path d="M14.10 9.95 H20.62 Q21.17 9.95 21.60 10.37 L27.25 16.20 Q27.92 16.905 27.25 17.61 L21.60 23.44 Q21.17 23.86 20.62 23.86 H14.10 C13.43 23.86 13.20 23.16 13.72 22.65 L19.22 17.26 Q19.57 16.905 19.22 16.55 L13.72 11.16 C13.20 10.65 13.43 9.95 14.10 9.95 Z" fill="url(#chevron)"/>
+  <rect x="9.94" y="25.61" width="20.12" height="2.80" rx="1.40" fill="url(#minibuffer)"/>
+</svg>
