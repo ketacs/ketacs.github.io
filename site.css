@@ -44,6 +44,8 @@ section { padding-block: clamp(52px, 8vw, 104px); }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }
 .button { padding: 10px 20px; border-radius: 6px; background: var(--lilac); color: var(--deep); font-weight: 600; text-decoration: none; }
 .button:hover { background: #fff; }
+/* In place of the install button while there is nothing to install. */
+.soon { padding: 9px 19px; border: 1px solid var(--lilac); border-radius: 6px; color: var(--lilac); font-weight: 600; }
 
 /* The demo keeps the IDE's dark colours in both themes. */
 .ide { overflow: hidden; border: 1px solid #6b45a3; border-radius: 8px; background: #1e1f22; color: #d5d7dc; font: 15px/1.5 var(--mono); }
